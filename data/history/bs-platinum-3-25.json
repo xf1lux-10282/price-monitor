@@ -38927,6 +38927,13 @@
       "method": "variation:25ml",
       "fx_usdjpy": 160.559,
       "price_jpy": 60210
+    },
+    {
+      "t": "2026-12-04T18:00:52Z",
+      "price": 375.0,
+      "method": "variation:25ml",
+      "fx_usdjpy": 160.673,
+      "price_jpy": 60252
     }
   ],
   "name": "Bostick & Sullivan: Platinum Solution #3 25ml",
