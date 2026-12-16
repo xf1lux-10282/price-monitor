@@ -40866,6 +40866,13 @@
       "method": "variation:10ml",
       "fx_usdjpy": 162.009,
       "price_jpy": 27590
+    },
+    {
+      "t": "2026-12-16T06:00:43Z",
+      "price": 170.3,
+      "method": "variation:10ml",
+      "fx_usdjpy": 161.978,
+      "price_jpy": 27585
     }
   ],
   "name": "Bostick & Sullivan: Sodium Platinum (Na2) 20% Solution 10ml",
