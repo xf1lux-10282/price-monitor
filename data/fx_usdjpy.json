@@ -34240,6 +34240,11 @@
       "t": "2026-12-17T11:00:40Z",
       "usdjpy": 161.928,
       "source": "Yahoo Finance"
+    },
+    {
+      "t": "2026-12-17T12:00:42Z",
+      "usdjpy": 161.933,
+      "source": "Yahoo Finance"
     }
   ]
 }
