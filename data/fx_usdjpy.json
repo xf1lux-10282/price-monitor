@@ -34285,6 +34285,11 @@
       "t": "2026-12-17T19:00:42Z",
       "usdjpy": 161.5,
       "source": "Yahoo Finance"
+    },
+    {
+      "t": "2026-12-17T20:00:44Z",
+      "usdjpy": 161.46,
+      "source": "Yahoo Finance"
     }
   ]
 }
