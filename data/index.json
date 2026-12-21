@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:00:55Z",
+  "generated": "2026-12-21T14:00:54Z",
   "products": [
     {
       "id": "bs-na2-platinum-20",
@@ -9,11 +9,11 @@
       "enabled": true,
       "target_price": null,
       "latest_price": 170.3,
-      "latest_time": "2026-12-21T13:00:48Z",
-      "latest_price_jpy": 27522,
-      "latest_fx": 161.608,
+      "latest_time": "2026-12-21T14:00:50Z",
+      "latest_price_jpy": 27537,
+      "latest_fx": 161.696,
       "first_price": 170.3,
-      "points": 5959
+      "points": 5960
     },
     {
       "id": "bs-platinum-3-25",
@@ -23,11 +23,11 @@
       "enabled": true,
       "target_price": null,
       "latest_price": 375.0,
-      "latest_time": "2026-12-21T13:00:52Z",
-      "latest_price_jpy": 60603,
-      "latest_fx": 161.608,
+      "latest_time": "2026-12-21T14:00:52Z",
+      "latest_price_jpy": 60636,
+      "latest_fx": 161.696,
       "first_price": 375.0,
-      "points": 5960
+      "points": 5961
     },
     {
       "id": "bs-palladium-3-25",
@@ -37,12 +37,12 @@
       "enabled": true,
       "target_price": null,
       "latest_price": 200.77,
-      "latest_time": "2026-12-21T13:00:55Z",
-      "latest_price_jpy": 32446,
-      "latest_fx": 161.608,
+      "latest_time": "2026-12-21T14:00:54Z",
+      "latest_price_jpy": 32464,
+      "latest_fx": 161.696,
       "first_price": 200.77,
-      "points": 5960
+      "points": 5961
     }
   ],
-  "fx_usdjpy": 161.608
+  "fx_usdjpy": 161.696
 }
