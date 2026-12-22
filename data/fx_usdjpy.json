@@ -34970,6 +34970,11 @@
       "t": "2026-12-22T20:01:02Z",
       "usdjpy": 161.672,
       "source": "Yahoo Finance"
+    },
+    {
+      "t": "2026-12-22T21:00:50Z",
+      "usdjpy": 161.66,
+      "source": "Yahoo Finance"
     }
   ]
 }
