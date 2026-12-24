@@ -35130,6 +35130,11 @@
       "t": "2026-12-24T01:00:48Z",
       "usdjpy": 161.824,
       "source": "Yahoo Finance"
+    },
+    {
+      "t": "2026-12-24T01:26:03Z",
+      "usdjpy": 161.852,
+      "source": "Yahoo Finance"
     }
   ]
 }
