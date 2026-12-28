@@ -42763,6 +42763,13 @@
       "method": "variation:25ml",
       "fx_usdjpy": 161.908,
       "price_jpy": 32506
+    },
+    {
+      "t": "2026-12-28T01:02:36Z",
+      "price": 200.77,
+      "method": "variation:25ml",
+      "fx_usdjpy": 161.944,
+      "price_jpy": 32513
     }
   ],
   "name": "Bostick & Sullivan: Palladium Solution #3 25ml",
