@@ -36280,6 +36280,11 @@
       "t": "2027-01-01T14:00:44Z",
       "usdjpy": 162.55,
       "source": "Yahoo Finance"
+    },
+    {
+      "t": "2027-01-01T15:00:43Z",
+      "usdjpy": 162.55,
+      "source": "Yahoo Finance"
     }
   ]
 }
