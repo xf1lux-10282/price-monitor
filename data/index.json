@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T03:00:47Z",
+  "generated": "2027-01-01T04:01:21Z",
   "products": [
     {
       "id": "bs-na2-platinum-20",
@@ -44,5 +44,5 @@
       "points": 6203
     }
   ],
-  "fx_usdjpy": 162.75
+  "fx_usdjpy": 162.864
 }
